@@ -6,10 +6,10 @@ In general, your STS client will run on a desktop platform like Windows, Linux o
 2. Select Advanced settings and highlight Inbound Rules in the left pane.
 3. Right click Inbound Rules and select New Rule.
 4. Add the port you need to open and click Next.
-5. Add the protocol (TCP or UDP) and the port number into the next window and click Next.
+5. Add the protocol (TCP) and the port number (3691) into the next window and click Next.
 6. Select Allow the connection in the next window and hit Next.
-7. Select the network type as you see fit and click Next.
-8. Name the rule something meaningful and click Finish.
+7. Select the network type as you see fit and click Next (selecting all is just fine).
+8. Name the rule something meaningful (i.e. STS client) and click Finish.
 
 ## Linux
 tbd
