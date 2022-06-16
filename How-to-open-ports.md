@@ -1,6 +1,6 @@
-# Windows
+## Windows
 * asd
 
-# Linux
+## Linux
 
-# Mac OSX
+## Mac OSX
