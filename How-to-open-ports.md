@@ -1,3 +1,5 @@
+# Note: This does not seem to be required anymore
+
 ## Why would I want to open a port?
 In general, your STS client will run on a desktop platform like Windows, Linux or Mac OSX. But sometimes it might be the case, that you want to be able to use the android application which should be connected to your desktop device. In order for the mobile application to connect to your desktop device, you will need to open a port on the machine your STS client is running on. In order to do this, please follow the instructions below for your operating system.
 
